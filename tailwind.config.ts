@@ -1,0 +1,3 @@
+import type { Config } from "tailwindcss";
+const config: Config = { content: ["./src/**/*.{js,ts,jsx,tsx,mdx}"], theme: { extend: { colors: { forest: "#063B20", deepforest: "#092B19", harvest: "#F4C928", cream: "#FFF5D9", tomato: "#D92727", ink: "#20251F" }, fontFamily: { bengali: ["var(--font-hind-siliguri)", "sans-serif"], sans: ["var(--font-inter)", "sans-serif"] }, boxShadow: { soft: "0 18px 55px rgba(6,59,32,.10)" } } }, plugins: [] };
+export default config;
